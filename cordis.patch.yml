@@ -1,0 +1,5 @@
+- insert:
+    - id: life-service-main
+      name: "@xyb-community/life-service-workbench"
+      config:
+        root: !!js dshHomePath('life-service')

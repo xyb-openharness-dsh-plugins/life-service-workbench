@@ -1,0 +1,17 @@
+{
+  "packageName": "@xyb-community/life-service-workbench",
+  "title": "肿瘤患者生活服务工作台（小生服宝 LifePal）",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/life-service-workbench",
+  "description": "跨病种生活服务线工作台：门特门慢备案、异地就医、双通道处方、惠民保商保理赔、慈善赠药周期与大病救助台账",
+  "slug": "life-service-workbench",
+  "targetUsers": "肿瘤与重疾患者及家属照护者",
+  "scenario": "统一管理门特续批、异地备案、双通道购药、商保/惠民保理赔与慈善买赠周期",
+  "completion": "随时掌握医保报销进度、赠药周期节点与年度自付费用台账",
+  "coreFlow": [
+    "看板查看医保备案到期与赠药节点",
+    "登记双通道购药、理赔材料与自付费用",
+    "导出年度医疗费用与报销汇总清单"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.65
+}

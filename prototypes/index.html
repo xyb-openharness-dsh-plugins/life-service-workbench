@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小生服宝 LifePal · 肿瘤/重疾患者生活服务与保障导航工作台原型入口</title>
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --card: #ffffff;
+      --ink: #1e2926;
+      --muted: #5a6b65;
+      --accent: #1d6f5f;
+      --accent-soft: #e6f4f0;
+      --border: #dce5e1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      padding: 32px 20px;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: 24px; }
+    p { margin: 0 0 14px; color: var(--muted); }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 16px; color: var(--accent); }
+    ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; }
+    li { margin-bottom: 4px; }
+    .foot {
+      margin-top: 20px;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <span class="badge">跨病种生活服务线 · life-service-workbench · v0.1.0</span>
+      <h1>小生服宝 LifePal · 肿瘤/重疾患者生活服务与保障导航工作台</h1>
+      <p>统一管理门特/门慢备案到期与续批倒计时、跨省异地就医备案、双通道国谈药电子处方流转周期、惠民保/商保理赔材料与报销台账、慈善基金会援助买赠（PAP）周期、残联/工会/民政大病救助时间线及年度自付费用封顶线追踪。</p>
+      <a class="btn" href="./v0.1/index.html">进入 v0.1 交互工作台原型 →</a>
+    </section>
+
+    <div class="grid">
+      <section class="card">
+        <h2>9 大生活服务与保障指标分组（24 项）</h2>
+        <ul>
+          <li>组 1：门特/门慢与异地备案倒计时（3 项）</li>
+          <li>组 2：双通道国谈药处方与供药周期（3 项）</li>
+          <li>组 3：年度自付费用与封顶线追踪（3 项）</li>
+          <li>组 4：惠民保/商保理赔进度（含离散散点 REIMBURSEMENT_AUDIT_STAGE）</li>
+          <li>组 5：慈善基金会买赠周期（含离散散点 PAP_CYCLE_STATUS_GRADE）</li>
+          <li>组 6：残联/工会/民政大病救助（2 项）</li>
+          <li>组 7：多层次报销与综合减负效率（2 项）</li>
+          <li>组 8：家庭经济毒性与现金流（含离散散点 FINANCIAL_TOXICITY_GRADE）</li>
+          <li>组 9：跨城就医交通与照护后勤（2 项）</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>双演示模拟档案（0 患者访谈 · 模拟示例）</h2>
+        <ul>
+          <li><strong>刘志强（profile-a）</strong>：58 岁男性，城镇职工医保跨省异地就医（徐州→上海），覆盖门特续批、异地转诊备案、双通道 DTP 购药、惠民保免赔额达标理赔、工会大病互助与慈善买 2 赠 2 周期。</li>
+          <li><strong>何静姝（profile-b）</strong>：46 岁女性，城乡居民医保本地就医（成都），覆盖门特认定与续批、双通道院外取药、百万医疗险 1 万元免赔额理赔、慈善买 3 赠 3 与民政大病救助/残联补贴。</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="foot">
+      仅用于个人保障资料整理与时限提醒，不替代医疗诊断或医保/商保官方核定 · 详见 docs/G1-SPEC.md
+    </div>
+  </div>
+</body>
+</html>
